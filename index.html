@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stopwatch</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Top nav -->
+<a class="about" href="#" aria-label="About">About</a>
+
+
+<!-- Main card -->
+<main class="stage" role="region" aria-label="Stopwatch">
+<h2 id="statusLabel" class="status">CLEAR</h2>
+<div id="time" class="time" aria-live="polite" aria-atomic="true">00:00:00</div>
+
+
+<div class="buttons">
+<button id="toggleBtn" class="fab" aria-pressed="false">
+<span>start/stop</span>
+</button>
+<button id="refreshBtn" class="fab small">
+<span>refresh</span>
+</button>
+</div>
+</main>
+
+
+<!-- Footer -->
+<footer class="footer">Copyright © 2025 Chinemerem Ugbo</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
